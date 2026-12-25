@@ -109,6 +109,7 @@ Would you like help setting up a **Notion tracker** or **automating commits**? ð
 | [0347-top-k-frequent-elements](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0128-longest-consecutive-sequence](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0383-ransom-note](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0383-ransom-note) |
+| [0242-valid-anagram](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
 | ------- |
@@ -138,6 +139,7 @@ Would you like help setting up a **Notion tracker** or **automating commits**? ð
 | [0015-3sum](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0455-assign-cookies) |
+| [0242-valid-anagram](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -176,6 +178,7 @@ Would you like help setting up a **Notion tracker** or **automating commits**? ð
 | [0020-valid-parentheses](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sanket-rajput/75-Days-DSA/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [0242-valid-anagram](https://github.com/sanket-rajput/75-Days-DSA/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
 | ------- |
